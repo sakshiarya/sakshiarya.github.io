@@ -100,7 +100,7 @@ author_profile: true
   <div class="pub-details">
     Sakshi Arya, Bharath K. Sriperumbudur ·
     <em>Electronic Journal of Statistics</em>, accepted (2026) ·
-    <a href="/assets/pdf/kernel_eps_greedy.pdf">PDF</a> ·
+    <a href="https://doi.org/10.1214/26-EJS2610">PDF</a> ·
     <a href="https://arxiv.org/abs/2306.17329">arXiv</a>
   </div>
 </div>
