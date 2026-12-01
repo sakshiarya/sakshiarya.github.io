@@ -99,7 +99,7 @@ author_profile: true
   <div class="pub-title">Kernel ε-Greedy for Multi-Armed Bandits with Covariates</div>
   <div class="pub-details">
     Sakshi Arya, Bharath K. Sriperumbudur ·
-    <em>Electronic Journal of Statistics</em>, accepted (2026) ·
+    <em>Electronic Journal of Statistics</em> (2026) ·
     <a href="https://doi.org/10.1214/26-EJS2610">PDF</a> ·
     <a href="https://arxiv.org/abs/2306.17329">arXiv</a>
   </div>
